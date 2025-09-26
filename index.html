@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="setter">
+            <div class="columns">
+                <label for="col-set">Columns:</label>
+                <input type="range" name="column-setter" id="col-set" min="1" max="60" class="ranger">
+            </div>
+            <div class="rows">
+                <label for="row-set">Rows:</label>
+                <input type="range" name="row-setter" id="row-set" min="1" max="25" class="ranger">
+            </div>
+            <div class="color-pallet">
+                <input type="color" name="color-pallet" id="color">
+            </div>
+            <div class="ops1">
+                <input type="button" value="Erase" id="eraser" class="btn-style">
+                <input type="button" value="Draw" id="drawer" class="btn-style">
+            </div>
+            <div class="ops">
+                <input type="button" value="Clear" id="clear" class="btn-style">
+                <input type="button" value="Create" id="create" class="btn-style">
+                <input type="button" value="Delete" id="deleter" class="btn-style">
+            </div>
+        </div>
+        <hr/>
+        <div class="paper"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
